@@ -1,0 +1,11 @@
+# Private original files
+workflow.json
+Code.gs
+.clasp.json
+.clasprc.json
+
+# Environment and secret files
+.env
+.env.*
+*.secret
+credentials.json
